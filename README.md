@@ -1,5 +1,9 @@
 # ESP32-S3 RLCD 4.2 天气时钟
 
+> **二次开发说明**：本仓库为毕业设计《基于ESP32-S3与反射式液晶屏的桌面AI智能终端系统设计与实现》的代码仓库，基于 [wickenzh/ESP32-S3-RLCD-4.2](https://github.com/wickenzh/ESP32-S3-RLCD-4.2) 二次开发（上游基线 v1.6.20，保留完整提交历史与 `upstream` 远程以便同步）。原创部分遵循上游非商业许可证（见 [LICENSE](LICENSE)，**严禁商用**）；小智 AI 移植部分遵循 MIT（见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)）。
+>
+> **本课题新增方向**：2×8 扩展接口外接模块（毫米波雷达/光照/CO2/NFC/红外/继电器/舵机）、设备端 MCP 工具扩展、米家/Home Assistant 云端桥接、存在感知驱动的分级功耗与光照补光闭环。
+
 > **语言：** 简体中文（当前） · [English](README_EN.md) · [繁體中文](README_zh_TW.md) · [日本語](README_JA.md)
 
 这是一个基于 **ESP32-S3** 和 **4.2 英寸 RLCD 屏幕** 的低功耗天气时钟固件项目。它把常驻显示、本地温湿度、联网天气、日历、图片展示、音频提醒、小智 AI 和 OTA 更新整合到一台桌面设备中。

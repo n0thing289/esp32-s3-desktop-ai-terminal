@@ -1,0 +1,16 @@
+# 构建产物与本地生成文件
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+*.pyc
+
+# 本地私密配置（严禁提交：Wi-Fi 凭据 / 私有 OTA 地址）
+wifi_secrets.h
+ota_endpoint_local.h
+
+# IDE 与系统文件
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
